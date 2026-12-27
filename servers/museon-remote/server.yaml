@@ -1,0 +1,23 @@
+name: museon-remote
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - social-media
+    - marketing
+    - creator-marketing
+    - analytics
+    - remote
+about:
+  title: MuseOn Social Growth
+  description: Social media growth MCP server for TikTok, Instagram, YouTube, and Xiaohongshu research, ad intelligence, video hooks, UGC briefs, publishing, and campaign analytics
+  icon: https://www.museon.ai/museon-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.museon.ai/mcp?toolset=ugc-ops
+oauth:
+  - provider: museon-remote
+    secret: museon-remote.personal_access_token
+    env: MUSEON_REMOTE_PERSONAL_ACCESS_TOKEN
